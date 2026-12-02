@@ -10,6 +10,6 @@
 `let numbers = [1,2,3,4,5]`
 - To access the methods we're gonna use the the array name and .
 
-numbers.push()
-numers.pop()
+numbers.push() - add elements
+numers.pop() - it removes the last element of the array and returns the removed element
 
