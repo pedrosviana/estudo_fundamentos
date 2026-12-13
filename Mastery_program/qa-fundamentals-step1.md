@@ -249,6 +249,8 @@ Rewrite this bad report into a good one:
 (Invent plausible details: be specific about steps, data, environment.)
 
 ---
+-> ***IR ATÉ AQUI NO PRIMEIRO CICLO | REVIEW RÁPIDO*** <-
+---
 
 ## 9. Test Planning, Strategy and Risk
 
